@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Banner del portafolio de Óscar Alvarado">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080d" />
+      <stop offset=".55" stop-color="#0b0a16" />
+      <stop offset="1" stop-color="#0a101d" />
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="340" x2="1180" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6" />
+      <stop offset=".48" stop-color="#22d3ee" />
+      <stop offset="1" stop-color="#f0abfc" />
+    </linearGradient>
+    <linearGradient id="name" x1="350" y1="170" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" />
+      <stop offset=".62" stop-color="#c4b5fd" />
+      <stop offset="1" stop-color="#67e8f9" />
+    </linearGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(230 190) rotate(90) scale(280 400)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c3aed" stop-opacity=".34" />
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyan" cx="0" cy="0" r="1" gradientTransform="translate(1050 160) rotate(90) scale(230 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity=".16" />
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#67e8f9" stroke-opacity=".055" stroke-width="1" />
+    </pattern>
+    <linearGradient id="glass" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity=".14" />
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".02" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".08" />
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+    <clipPath id="frame">
+      <rect width="1280" height="420" rx="28" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="#08080d" />
+    <rect width="1280" height="420" fill="url(#bg)" />
+    <rect width="1280" height="420" fill="url(#grid)" />
+    <rect width="1280" height="420" fill="url(#violet)" />
+    <rect width="1280" height="420" fill="url(#cyan)" />
+
+    <circle cx="215" cy="205" r="188" fill="none" stroke="url(#accent)" stroke-opacity=".14" stroke-dasharray="2 9" />
+    <circle cx="215" cy="205" r="152" fill="none" stroke="url(#accent)" stroke-opacity=".1" />
+    <circle cx="1052" cy="168" r="170" fill="none" stroke="url(#accent)" stroke-opacity=".11" stroke-dasharray="1 10" />
+
+    <g transform="translate(86 106) scale(4.2)">
+      <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="14" fill="#08080d" />
+      <rect x="3.75" y="3.75" width="40.5" height="40.5" rx="13" fill="#38bdf8" fill-opacity=".12" />
+      <rect x="3.75" y="3.75" width="40.5" height="40.5" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5" />
+      <rect x="6.75" y="6.75" width="34.5" height="34.5" rx="10.5" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".08" stroke-width=".8" />
+      <circle cx="24" cy="23.5" r="13.2" fill="none" stroke="url(#accent)" stroke-opacity=".32" stroke-width="1" stroke-dasharray="1.5 4.2" />
+      <path d="M24 10.5 34.2 33.5h-4.8l-1.8-4.2h-7.2l-1.8 4.2h-4.8L24 10.5Z" fill="url(#accent)" />
+      <path d="m22 25.1 2-4.7 2 4.7h-4Z" fill="#08080d" />
+      <path d="M8 37.2c5-3.1 10-3.1 15 0s10 3.1 15 0" fill="none" stroke="url(#accent)" stroke-width="1.1" stroke-linecap="round" stroke-opacity=".55" />
+      <circle cx="37.2" cy="10.8" r="2.1" fill="#67e8f9" />
+      <circle cx="37.2" cy="10.8" r="4.2" fill="none" stroke="#67e8f9" stroke-opacity=".25" />
+      <circle cx="10.6" cy="13.8" r="1.2" fill="#f0abfc" fill-opacity=".85" />
+    </g>
+
+    <text x="352" y="122" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="7">PORTFOLIO / 2026</text>
+    <text x="350" y="205" fill="url(#name)" font-family="Onest, Inter, Segoe UI, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">Óscar Alvarado</text>
+    <text x="352" y="249" fill="#cbd5e1" font-family="Onest, Inter, Segoe UI, sans-serif" font-size="23" font-weight="500" letter-spacing=".4">Frontend Jr. · Data &amp; IA Jr.</text>
+
+    <rect x="352" y="278" width="560" height="1" fill="url(#accent)" fill-opacity=".45" />
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.4">
+      <g>
+        <rect x="352" y="300" width="91" height="34" rx="17" fill="#ffffff" fill-opacity=".035" stroke="#67e8f9" stroke-opacity=".22" />
+        <text x="397.5" y="322" text-anchor="middle" fill="#a5f3fc">REACT</text>
+      </g>
+      <g>
+        <rect x="453" y="300" width="132" height="34" rx="17" fill="#ffffff" fill-opacity=".035" stroke="#c4b5fd" stroke-opacity=".22" />
+        <text x="519" y="322" text-anchor="middle" fill="#ddd6fe">TYPESCRIPT</text>
+      </g>
+      <g>
+        <rect x="595" y="300" width="100" height="34" rx="17" fill="#ffffff" fill-opacity=".035" stroke="#fde68a" stroke-opacity=".22" />
+        <text x="645" y="322" text-anchor="middle" fill="#fde68a">PYTHON</text>
+      </g>
+      <g>
+        <rect x="705" y="300" width="106" height="34" rx="17" fill="#ffffff" fill-opacity=".035" stroke="#6ee7b7" stroke-opacity=".22" />
+        <text x="758" y="322" text-anchor="middle" fill="#a7f3d0">FASTAPI</text>
+      </g>
+      <g>
+        <rect x="821" y="300" width="70" height="34" rx="17" fill="#ffffff" fill-opacity=".035" stroke="#f0abfc" stroke-opacity=".22" />
+        <text x="856" y="322" text-anchor="middle" fill="#f5d0fe">SQL</text>
+      </g>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2.4" text-anchor="end">
+      <text x="1188" y="126" fill="#86efac">● OPEN TO WORK</text>
+      <text x="1188" y="352" fill="#67e8f9" fill-opacity=".62">FRONTEND · DATA · IA</text>
+      <text x="1188" y="374" fill="#f0abfc" fill-opacity=".48">BUCARAMANGA · CO</text>
+    </g>
+
+    <path d="M1174 190h18M1183 181v18" stroke="#67e8f9" stroke-opacity=".4" stroke-linecap="round" />
+    <circle cx="1132" cy="244" r="3" fill="#f0abfc" fill-opacity=".7" />
+    <circle cx="1205" cy="212" r="1.8" fill="#67e8f9" fill-opacity=".8" />
+
+    <rect x="24" y="24" width="32" height="1" fill="#67e8f9" fill-opacity=".55" />
+    <rect x="24" y="24" width="1" height="32" fill="#67e8f9" fill-opacity=".55" />
+    <rect x="1224" y="395" width="32" height="1" fill="#f0abfc" fill-opacity=".45" />
+    <rect x="1255" y="364" width="1" height="32" fill="#f0abfc" fill-opacity=".45" />
+  </g>
+</svg>
