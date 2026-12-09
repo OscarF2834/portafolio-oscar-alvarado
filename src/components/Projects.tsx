@@ -28,8 +28,8 @@ export function Projects() {
         <span className="section-number">02 / Proyectos</span>
         <h2>Proyectos</h2>
         <p>
-          Una selección de trabajos de frontend y de análisis de datos. Estoy actualizando el
-          portafolio con nuevos proyectos: ¡estoy trabajando en más!
+          Una selección de los proyectos más completos de mi GitHub y de mi formación. Los
+          destacados combinan producto, arquitectura y datos; ¡sigo trabajando en nuevos retos!
         </p>
       </div>
 
@@ -61,8 +61,16 @@ export function Projects() {
             onPointerMove={moveSpotlight}
           >
             <div className="project-thumbnail">
+              <img
+                className="project-image"
+                src={project.image}
+                alt={project.imageAlt}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+              />
+              <span className="thumbnail-overlay" aria-hidden="true" />
               <span className="thumbnail-grid" aria-hidden="true" />
-              <span className="thumbnail-initials">{project.initials}</span>
+              {project.featured ? <span className="thumbnail-featured">Destacado</span> : null}
               <span className="thumbnail-category">{project.category}</span>
             </div>
 

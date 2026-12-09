@@ -1011,47 +1011,93 @@ a {
 
 .project-thumbnail {
   position: relative;
-  display: grid;
-  place-items: center;
-  height: 156px;
+  isolation: isolate;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background:
     radial-gradient(circle at 32% 18%, color-mix(in srgb, var(--accent) 32%, transparent), transparent 60%),
     linear-gradient(135deg, #222228, #151518);
 }
 
+.project-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.55s cubic-bezier(0.2, 0.75, 0.25, 1), filter 0.4s ease;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.045);
+  filter: saturate(1.08) contrast(1.03);
+}
+
+.thumbnail-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to bottom, rgba(7, 8, 12, 0.02) 28%, rgba(7, 8, 12, 0.78) 100%),
+    radial-gradient(circle at 50% 0, transparent 38%, rgba(7, 8, 12, 0.28) 100%);
+  pointer-events: none;
+}
+
 .thumbnail-grid {
   position: absolute;
   inset: 0;
+  z-index: 2;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 24px 24px;
-  mask-image: linear-gradient(to bottom, #000, transparent);
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: linear-gradient(to bottom, #000, transparent 72%);
+  opacity: 0.6;
+  mix-blend-mode: screen;
+  pointer-events: none;
 }
 
-.thumbnail-initials {
-  position: relative;
-  color: var(--accent);
-  font-size: 2.8rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+.thumbnail-category,
+.thumbnail-featured {
+  position: absolute;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(12, 12, 14, 0.58);
+  color: #f4f4f5;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
 }
 
 .thumbnail-category {
-  position: absolute;
   bottom: 12px;
   left: 14px;
-  padding: 4px 9px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 999px;
-  background: rgba(12, 12, 14, 0.5);
-  color: #e4e4e7;
-  font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+}
+
+.thumbnail-featured {
+  top: 12px;
+  right: 14px;
+  border-color: color-mix(in srgb, var(--accent) 48%, transparent);
+  background: color-mix(in srgb, var(--accent) 18%, rgba(12, 12, 14, 0.72));
+  color: color-mix(in srgb, var(--accent) 72%, #ffffff);
+  box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.thumbnail-featured::before {
+  width: 5px;
+  height: 5px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 8px currentColor;
+  content: '';
 }
 
 .project-body {
@@ -2588,11 +2634,6 @@ main,
   mix-blend-mode: screen;
 }
 
-.thumbnail-initials {
-  text-shadow: 0 0 28px color-mix(in srgb, var(--accent) 55%, transparent);
-  animation: holo-pulse 4s ease-in-out infinite;
-}
-
 .diploma-card {
   background:
     radial-gradient(circle at 100% 0%, rgba(139, 92, 246, 0.11), transparent 52%),
@@ -2827,16 +2868,6 @@ main,
   55%,
   100% {
     transform: translateY(45%);
-  }
-}
-
-@keyframes holo-pulse {
-  0%,
-  100% {
-    opacity: 0.82;
-  }
-  50% {
-    opacity: 1;
   }
 }
 

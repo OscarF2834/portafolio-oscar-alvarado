@@ -52,6 +52,65 @@ El sitio está construido con **React, TypeScript, Vite y CSS puro**, sin framew
   <img src="docs/preview.webp" alt="Vista previa del portafolio de Óscar Alvarado" width="88%" />
 </div>
 
+## ✦ Proyectos destacados
+
+Una selección de los proyectos más completos de mi GitHub y de mi formación. Las tarjetas del portafolio incluyen una imagen de referencia de cada proyecto.
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/OscarF2834/Plataforma_Comercio_Energia">
+        <img src="public/images/projects/energia.webp" alt="Plataforma de comercio de energía" width="100%" />
+      </a>
+      <h3>⚡ Comercio de energía</h3>
+      <p><code>React</code> <code>TypeScript</code> <code>Laravel</code></p>
+      <p>Mercado de excedentes renovables con dashboard, publicación de ofertas y patrones de diseño.</p>
+      <a href="https://github.com/OscarF2834/Plataforma_Comercio_Energia">Ver repositorio →</a>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/OscarF2834/TUTOIA">
+        <img src="public/images/projects/tutoia.webp" alt="TutoIA, evaluación de sustentaciones con IA" width="100%" />
+      </a>
+      <h3>🤖 TutoIA</h3>
+      <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>PLN</code></p>
+      <p>Avatar evaluador AURA para sustentaciones de grado, con rúbrica institucional y actas automáticas.</p>
+      <a href="https://github.com/OscarF2834/TUTOIA">Ver repositorio →</a>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/OscarF2834/MAPAS-KOHONEN">
+        <img src="public/images/projects/mapas-kohonen.webp" alt="Mapas auto-organizados de Kohonen" width="100%" />
+      </a>
+      <h3>🧠 Mapas de Kohonen</h3>
+      <p><code>Python</code> <code>NumPy</code> <code>Matplotlib</code></p>
+      <p>SOM implementado desde cero con demo interactiva, matriz-U y visualización de grupos aprendidos.</p>
+      <a href="https://github.com/OscarF2834/MAPAS-KOHONEN">Ver repositorio →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top">
+      <img src="public/images/projects/inderbu.webp" alt="Análisis de reservas del INDERBÚ" width="100%" />
+      <h3>📊 INDERBÚ</h3>
+      <p><code>Python</code> <code>Pandas</code> <code>PySpark</code></p>
+      <p>Análisis de más de 237.000 reservas de escenarios deportivos y procesamiento distribuido.</p>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://restauranteparcialfinal2.onrender.com/">
+        <img src="public/images/projects/restaurante.webp" alt="Aplicación web para restaurante" width="100%" />
+      </a>
+      <h3>🍽️ Restaurante</h3>
+      <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Spring Boot</code></p>
+      <p>Interfaz web conectada a un backend REST con controladores y microservicios.</p>
+      <a href="https://restauranteparcialfinal2.onrender.com/">Ver demo →</a>
+    </td>
+    <td width="33.33%" valign="top">
+      <img src="public/images/projects/weka.webp" alt="Data mining sobre Instagram Stories" width="100%" />
+      <h3>📱 Instagram Stories</h3>
+      <p><code>WEKA</code> <code>Python</code> <code>Clasificación</code></p>
+      <p>Cerca de 10.000 instancias, seis clasificadores y detección de fuga de datos.</p>
+    </td>
+  </tr>
+</table>
+
 ## ✦ Dos perfiles, un mismo enfoque
 
 <table>
@@ -97,7 +156,7 @@ El sitio está construido con **React, TypeScript, Vite y CSS puro**, sin framew
 - 🧬 **Identidad visual propia** con monograma “OA”, favicon y banner a juego.
 - 🌌 **Capa futurista** con rejilla animada, aurora, campo de estrellas, scanlines y marco HUD.
 - ✨ **Detalles holográficos** en el nombre, botones, tarjetas, marquesina y miniaturas de proyectos.
-- 🗂️ **Proyectos filtrables** por perfil: frontend y datos/IA.
+- 🗂️ **Proyectos filtrables** por perfil: frontend y datos/IA, con imágenes de referencia reales y proyectos destacados.
 - 🧠 **Perfil profesional** con línea de tiempo y bloque de tecnologías en progreso.
 - 📄 **Hojas de vida descargables** en PDF para cada perfil.
 - 📱 **Diseño responsive** probado en móvil, tablet y escritorio.
@@ -112,7 +171,9 @@ El sitio está construido con **React, TypeScript, Vite y CSS puro**, sin framew
 │   └── preview.webp            # Vista previa del portafolio
 ├── public/
 │   ├── cv/                     # Hojas de vida en PDF
-│   ├── images/                 # Retrato optimizado
+│   ├── images/
+│   │   ├── projects/           # Imágenes de referencia de cada proyecto
+│   │   └── oscar-portrait.*    # Retrato optimizado
 │   ├── logos/                  # Logos locales de tecnologías
 │   ├── favicon.svg             # Favicon con el monograma OA
 │   └── robots.txt

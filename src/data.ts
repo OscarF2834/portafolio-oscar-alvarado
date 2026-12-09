@@ -13,8 +13,11 @@ export interface Project {
   category: string
   tags: string[]
   description: string
+  image: string
+  imageAlt: string
   initials: string
   accent: string
+  featured?: boolean
   link?: SocialLink
 }
 
@@ -104,16 +107,68 @@ export const projects: Project[] = [
     id: 'energia',
     title: 'Plataforma de comercio de energía',
     profile: 'frontend',
-    category: 'Frontend',
-    tags: ['React', 'TypeScript', 'Vite'],
+    category: 'Full stack',
+    tags: ['React', 'TypeScript', 'Laravel'],
     description:
-      'Mercado de excedentes de energía con catálogo de ofertas, publicación y compra, dashboard de actividad, balance y predicción de excedentes. Componentes organizados con patrones de diseño Observer, Strategy, Command y Factory.',
+      'Mercado de excedentes de energía con catálogo de ofertas, publicación y compra, dashboard de actividad, balance y predicción de excedentes. Frontend en React + TypeScript y backend Laravel, organizados con patrones de diseño.',
+    image: './images/projects/energia.webp',
+    imageAlt: 'Vista principal de la plataforma de comercio de energía renovable',
     initials: 'EN',
     accent: '#61dafb',
+    featured: true,
     link: {
       label: 'Ver código',
       href: 'https://github.com/OscarF2834/Plataforma_Comercio_Energia',
     },
+  },
+  {
+    id: 'tutoia',
+    title: 'TutoIA: evaluación de sustentaciones con IA',
+    profile: 'data',
+    category: 'IA',
+    tags: ['Python', 'FastAPI', 'React', 'PLN'],
+    description:
+      'Plataforma para automatizar la evaluación de sustentaciones de grado con un avatar llamado AURA. Combina PLN, rúbrica institucional y un motor híbrido LLM + heurístico para generar preguntas y actas de desempeño.',
+    image: './images/projects/tutoia.webp',
+    imageAlt: 'Portada de TutoIA con el avatar evaluador AURA',
+    initials: 'IA',
+    accent: '#c084fc',
+    featured: true,
+    link: {
+      label: 'Ver código',
+      href: 'https://github.com/OscarF2834/TUTOIA',
+    },
+  },
+  {
+    id: 'kohonen',
+    title: 'Mapas auto-organizados de Kohonen',
+    profile: 'data',
+    category: 'Data science',
+    tags: ['Python', 'NumPy', 'Matplotlib'],
+    description:
+      'Red SOM implementada desde cero para ordenar datos sin etiquetas. Incluye una demostración interactiva por capítulos, entrenamiento con vecindario gaussiano y visualización de la matriz-U y los grupos aprendidos.',
+    image: './images/projects/mapas-kohonen.webp',
+    imageAlt: 'Visualización del mapa de Kohonen y su matriz-U',
+    initials: 'SM',
+    accent: '#22d3ee',
+    featured: true,
+    link: {
+      label: 'Ver código',
+      href: 'https://github.com/OscarF2834/MAPAS-KOHONEN',
+    },
+  },
+  {
+    id: 'inderbu',
+    title: 'Análisis de datos a gran escala: INDERBÚ',
+    profile: 'data',
+    category: 'Datos',
+    tags: ['Python', 'Pandas', 'PySpark', 'Colab'],
+    description:
+      'Proyecto en equipo con más de 237.000 reservas de escenarios deportivos. Limpieza, análisis exploratorio y visualización de patrones; procesamiento distribuido con MapReduce y Apache Spark.',
+    image: './images/projects/inderbu.webp',
+    imageAlt: 'Panel de análisis de las reservas de escenarios deportivos del INDERBÚ',
+    initials: 'DB',
+    accent: '#60a5fa',
   },
   {
     id: 'restaurante',
@@ -123,30 +178,14 @@ export const projects: Project[] = [
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Spring Boot'],
     description:
       'Interfaz web para un restaurante desarrollada con HTML, CSS y JavaScript, conectada a un backend en Java y Spring Boot mediante controladores REST y microservicios.',
+    image: './images/projects/restaurante.webp',
+    imageAlt: 'Sitio web del restaurante con su portada y menú',
     initials: 'RS',
     accent: '#fbbf24',
-  },
-  {
-    id: 'inderbu',
-    title: 'Análisis de datos a gran escala: INDERBÚ',
-    profile: 'data',
-    category: 'Datos',
-    tags: ['Python', 'Pandas', 'PySpark', 'Colab'],
-    description:
-      'Proyecto en equipo con datos abiertos de reservas de escenarios deportivos. Limpieza y análisis exploratorio con NumPy y Pandas, y procesamiento distribuido con MapReduce y Apache Spark.',
-    initials: 'DB',
-    accent: '#60a5fa',
-  },
-  {
-    id: 'tutoia',
-    title: 'TutoIA: evaluación de sustentaciones con IA',
-    profile: 'data',
-    category: 'IA',
-    tags: ['PLN', 'Machine Learning', 'APA 7'],
-    description:
-      'Propuesta de trabajo de grado: plataforma con PLN y avatar evaluador de sustentaciones. Marco del problema, estado del arte, fundamentación teórica, plan de 22 semanas y consideraciones éticas.',
-    initials: 'IA',
-    accent: '#c084fc',
+    link: {
+      label: 'Ver demo',
+      href: 'https://restauranteparcialfinal2.onrender.com/',
+    },
   },
   {
     id: 'weka',
@@ -156,6 +195,8 @@ export const projects: Project[] = [
     tags: ['WEKA', 'Python', 'Clasificación'],
     description:
       'Investigación sobre negocios gastronómicos de Bucaramanga con cerca de 10.000 instancias. Preparación de datos y ejecución de seis algoritmos de clasificación, con detección de fuga de datos en una variable derivada.',
+    image: './images/projects/weka.webp',
+    imageAlt: 'Visual de referencia del proyecto de data mining sobre Instagram Stories',
     initials: 'IG',
     accent: '#fb7185',
   },
