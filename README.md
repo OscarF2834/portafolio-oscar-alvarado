@@ -12,6 +12,9 @@
   </p>
 
   <p>
+    <a href="https://OscarF2834.github.io/portafolio-oscar-alvarado/">
+      <img src="https://img.shields.io/badge/Ver%20sitio-En%20vivo-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Ver portafolio en vivo" />
+    </a>
     <a href="https://github.com/OscarF2834">
       <img src="https://img.shields.io/badge/GitHub-OscarF2834-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
@@ -175,6 +178,7 @@ Abre `http://localhost:5173/` en tu navegador.
 
 | | |
 | :---: | :--- |
+| 🌐 **Sitio web** | [OscarF2834.github.io/portafolio-oscar-alvarado](https://OscarF2834.github.io/portafolio-oscar-alvarado/) |
 | 📍 **Ubicación** | Bucaramanga, Colombia |
 | ✉️ **Email** | [pipesegoviaalvarado@gmail.com](mailto:pipesegoviaalvarado@gmail.com) |
 | 💬 **WhatsApp** | [+57 313 234 1271](https://wa.me/573132341271) |
