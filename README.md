@@ -31,7 +31,9 @@
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
     <img src="https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 5" />
     <img src="https://img.shields.io/badge/CSS3-puro-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/Build-passing-22C55E?style=flat-square" alt="Build passing" />
+    <a href="https://github.com/OscarF2834/portafolio-oscar-alvarado/actions/workflows/deploy.yml">
+      <img src="https://github.com/OscarF2834/portafolio-oscar-alvarado/actions/workflows/deploy.yml/badge.svg" alt="Despliegue en GitHub Pages" />
+    </a>
     <img src="https://img.shields.io/badge/Open%20to%20work-✓-86EFAC?style=flat-square" alt="Open to work" />
   </p>
 </div>
