@@ -1,28 +1,6 @@
-import { AwardIcon, ChartIcon, SparklesIcon } from './Icons'
-
-const categories = [
-  {
-    icon: <AwardIcon />,
-    title: 'Certificaciones técnicas',
-    description:
-      'Certificados de cursos y programas de desarrollo frontend, fundamentos de programación y herramientas del ecosistema web.',
-    tags: ['Frontend', 'Web', 'Dev'],
-  },
-  {
-    icon: <ChartIcon />,
-    title: 'Datos e inteligencia artificial',
-    description:
-      'Diplomas de análisis de datos, machine learning, procesamiento distribuido y aplicación de IA a problemas reales.',
-    tags: ['Datos', 'IA', 'ML'],
-  },
-  {
-    icon: <SparklesIcon />,
-    title: 'Cursos y reconocimientos',
-    description:
-      'Participaciones, cursos complementarios y logros académicos que complementan mi formación profesional.',
-    tags: ['Cursos', 'Logros'],
-  },
-]
+import type { CSSProperties } from 'react'
+import { diplomas } from '../data'
+import { ArrowIcon, AwardIcon } from './Icons'
 
 export function Diplomas() {
   return (
@@ -31,35 +9,91 @@ export function Diplomas() {
         <span className="section-number">04 / Diplomas</span>
         <h2>Diplomas y certificados</h2>
         <p>
-          Estoy reuniendo los certificados de mi formación. Este espacio quedará reservado para
-          compartirlos muy pronto, organizados por área.
+          Títulos oficiales que respaldan mi formación técnica, tecnológica y de bachillerato. Cada
+          tarjeta incluye una vista previa del documento y el acceso al PDF original.
         </p>
       </div>
 
       <div className="diploma-grid">
-        {categories.map((category) => (
-          <article className="diploma-card" key={category.title} data-reveal>
+        {diplomas.map((diploma, index) => (
+          <article
+            className="diploma-card"
+            key={diploma.id}
+            data-reveal
+            style={
+              {
+                '--diploma-accent': diploma.accent,
+                animationDelay: `${index * 90}ms`,
+              } as CSSProperties
+            }
+          >
             <span className="diploma-glow" aria-hidden="true" />
-            <div className="diploma-top">
-              <span className="diploma-icon">{category.icon}</span>
-              <span className="pending-pill">Próximamente</span>
-            </div>
-            <h3>{category.title}</h3>
-            <p>{category.description}</p>
-            <div className="diploma-tags">
-              {category.tags.map((tag) => (
-                <span key={tag}>{tag}</span>
-              ))}
+
+            <a
+              className="diploma-preview"
+              href={diploma.document}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Abrir el diploma en PDF: ${diploma.title}`}
+            >
+              <img
+                src={diploma.preview}
+                alt={`Vista previa del diploma: ${diploma.title}`}
+                loading="lazy"
+                decoding="async"
+              />
+              <span className="diploma-preview-action">
+                <span>Ver diploma</span>
+                <ArrowIcon width={14} height={14} />
+              </span>
+            </a>
+
+            <div className="diploma-content">
+              <div className="diploma-top">
+                <span className="diploma-icon">
+                  <AwardIcon />
+                </span>
+                <span className="diploma-status">Título obtenido</span>
+              </div>
+
+              <h3>{diploma.title}</h3>
+
+              <div className="diploma-institution">
+                <span className="diploma-logo">
+                  <img
+                    src={diploma.institutionLogo}
+                    alt={`Logo de ${diploma.institution}`}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+                <span className="diploma-institution-copy">
+                  <strong>{diploma.institution}</strong>
+                  <span>
+                    {diploma.location} · {diploma.date}
+                  </span>
+                </span>
+              </div>
+
+              <p>{diploma.description}</p>
+
+              <div className="diploma-tags">
+                {diploma.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
             </div>
           </article>
         ))}
       </div>
 
       <div className="diploma-note" data-reveal>
-        <span className="diploma-note-icon" aria-hidden="true">◎</span>
+        <span className="diploma-note-icon" aria-hidden="true">
+          ◎
+        </span>
         <p>
-          <strong>Espacio en preparación.</strong> A medida que reúna los diplomas, los añadiré aquí
-          con su fecha, institución y enlace de verificación.
+          <strong>Documentos oficiales.</strong> Haz clic en cualquier vista previa para abrir el
+          diploma completo en PDF.
         </p>
       </div>
     </section>

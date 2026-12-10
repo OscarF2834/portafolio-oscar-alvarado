@@ -21,6 +21,20 @@ export interface Project {
   link?: SocialLink
 }
 
+export interface Diploma {
+  id: string
+  title: string
+  institution: string
+  institutionLogo: string
+  location: string
+  date: string
+  description: string
+  tags: string[]
+  preview: string
+  document: string
+  accent: string
+}
+
 export interface TimelineItem {
   title: string
   organization: string
@@ -199,6 +213,51 @@ export const projects: Project[] = [
     imageAlt: 'Visual de referencia del proyecto de data mining sobre Instagram Stories',
     initials: 'IG',
     accent: '#fb7185',
+  },
+]
+
+export const diplomas: Diploma[] = [
+  {
+    id: 'tecnologo-uts',
+    title: 'Tecnólogo en Desarrollo de Sistemas Informáticos',
+    institution: 'Unidades Tecnológicas de Santander',
+    institutionLogo: './logos/uts.png',
+    location: 'Bucaramanga, Santander',
+    date: 'Abril de 2025',
+    description:
+      'Título de tecnólogo otorgado por la UTS tras culminar la formación en desarrollo de software, bases de datos, redes y fundamentos de ingeniería de sistemas.',
+    tags: ['UTS', 'Tecnología', '2025'],
+    preview: './diplomas/previews/tecnologo-desarrollo-sistemas-uts.webp',
+    document: './diplomas/tecnologo-desarrollo-sistemas-uts.pdf',
+    accent: '#60a5fa',
+  },
+  {
+    id: 'tecnico-sena',
+    title: 'Técnico en Contabilización de Operaciones Comerciales y Financieras',
+    institution: 'Servicio Nacional de Aprendizaje · SENA',
+    institutionLogo: './logos/sena.png',
+    location: 'Floridablanca, Santander',
+    date: 'Noviembre de 2021',
+    description:
+      'Formación técnica orientada al registro contable, el manejo de información comercial y financiera y el apoyo a procesos administrativos y de control.',
+    tags: ['SENA', 'Técnico', '2021'],
+    preview: './diplomas/previews/tecnico-contabilidad-sena.webp',
+    document: './diplomas/tecnico-contabilidad-sena.pdf',
+    accent: '#22c55e',
+  },
+  {
+    id: 'bachiller-gabriela-mistral',
+    title: 'Bachiller Técnico en Contabilización de Operaciones Comerciales y Financieras',
+    institution: 'Instituto Empresarial Gabriela Mistral',
+    institutionLogo: './logos/gabriela-mistral.png',
+    location: 'Floridablanca, Santander',
+    date: 'Noviembre de 2021',
+    description:
+      'Título de bachiller técnico con especialidad en contabilización de operaciones comerciales y financieras, otorgado al culminar la educación media técnica.',
+    tags: ['Media técnica', 'Bachillerato', '2021'],
+    preview: './diplomas/previews/bachiller-tecnico-gabriela-mistral.webp',
+    document: './diplomas/bachiller-tecnico-gabriela-mistral.pdf',
+    accent: '#f59e0b',
   },
 ]
 

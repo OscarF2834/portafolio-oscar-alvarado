@@ -159,6 +159,7 @@ Una selección de los proyectos más completos de mi GitHub y de mi formación. 
 - 🗂️ **Proyectos filtrables** por perfil: frontend y datos/IA, con imágenes de referencia reales y proyectos destacados.
 - 🧠 **Perfil profesional** con línea de tiempo y bloque de tecnologías en progreso.
 - 📄 **Hojas de vida descargables** en PDF para cada perfil.
+- 🎓 **Diplomas con vista previa**, descripción, institución y enlace al documento original.
 - 📱 **Diseño responsive** probado en móvil, tablet y escritorio.
 - ♿ **Accesibilidad** con navegación por teclado, etiquetas ARIA, contraste cuidado y soporte para `prefers-reduced-motion`.
 
@@ -171,6 +172,7 @@ Una selección de los proyectos más completos de mi GitHub y de mi formación. 
 │   └── preview.webp            # Vista previa del portafolio
 ├── public/
 │   ├── cv/                     # Hojas de vida en PDF
+│   ├── diplomas/               # Diplomas en PDF y sus vistas previas
 │   ├── images/
 │   │   ├── projects/           # Imágenes de referencia de cada proyecto
 │   │   └── oscar-portrait.*    # Retrato optimizado
@@ -234,6 +236,14 @@ Abre `http://localhost:5173/` en tu navegador.
 | **Datos e IA** | [Descargar CV Datos e IA](public/cv/CV-Datos-IA.pdf) |
 
 > Los PDFs conservan el nombre legal completo y la información original de cada perfil.
+
+## ✦ Diplomas
+
+| Título | Institución | Documento |
+| :--- | :--- | :--- |
+| **Tecnólogo en Desarrollo de Sistemas Informáticos** | Unidades Tecnológicas de Santander · UTS | [Ver diploma](public/diplomas/tecnologo-desarrollo-sistemas-uts.pdf) |
+| **Técnico en Contabilización de Operaciones Comerciales y Financieras** | Servicio Nacional de Aprendizaje · SENA | [Ver diploma](public/diplomas/tecnico-contabilidad-sena.pdf) |
+| **Bachiller Técnico en Contabilización de Operaciones Comerciales y Financieras** | Instituto Empresarial Gabriela Mistral | [Ver diploma](public/diplomas/bachiller-tecnico-gabriela-mistral.pdf) |
 
 ## ✦ Contacto
 
